@@ -1,0 +1,12 @@
+### Test the health endpoint
+http://127.0.0.1:8000/health
+
+### Test the RAG endpoint
+POST /rag HTTP/1.1
+Host: 127.0.0.1:8000
+Content-Type: application/json
+
+{
+    "query": "what is punishment for theft?",
+    "top_k": 2
+}

@@ -1,0 +1,218 @@
+{
+  "summary": {
+    "total_queries": 5,
+    "rag_top1_accuracy": 1.0,
+    "rag_topk_accuracy": 1.0,
+    "rag_exact_match_accuracy": 0.4,
+    "rag_avg_precision": 0.9,
+    "rag_avg_recall": 0.867,
+    "rag_avg_f1": 0.853,
+    "rag_mean_reciprocal_rank": 1.0,
+    "rag_grounded_answer_rate": 1.0,
+    "baseline_topk_accuracy": 0.6,
+    "baseline_avg_precision": 0.367,
+    "baseline_avg_recall": 0.333,
+    "baseline_avg_f1": 0.3,
+    "baseline_hallucination_rate": 0.8,
+    "f1_improvement_over_baseline": 0.553,
+    "accuracy_improvement_over_baseline": 0.4
+  },
+  "detailed_results": [
+    {
+      "query": "What is punishment for theft?",
+      "expected_sections": [
+        379,
+        382
+      ],
+      "rag": {
+        "answer": "According to Section 379 of the Indian Penal Code, the punishment for theft is imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+        "citations": [
+          379,
+          382
+        ],
+        "metrics": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_match": true,
+          "true_positive": 2,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "baseline": {
+        "answer": "According to the Indian Penal Code (IPC), the punishment for theft is imprisonment for a term which may extend to three years, or fine, or both (Section 379 IPC). If the theft is committed in a dwelling house, the punishment can be imprisonment for a term which may extend to seven years, or fine, or both (Section 380 IPC). If the theft is committed by a person who has been previously convicted of theft, the punishment can be imprisonment for a term which may extend to seven years, or fine, or both (Section 381 IPC). Additionally, if the theft is committed by a person who has been previously convicted of theft and the value of the stolen property is Rs. 50,000 or more, the punishment can be imprisonment for a term which may extend to 10 years, or fine, or both (Section 382 IPC). \n\nPlease note that the punishment for theft may vary depending on the specific circumstances of the case and the discretion of the court.",
+        "predicted_sections": [
+          379,
+          380,
+          381,
+          382
+        ],
+        "metrics": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667,
+          "exact_match": false,
+          "true_positive": 2,
+          "false_positive": 2,
+          "false_negative": 0
+        }
+      }
+    },
+    {
+      "query": "What is punishment for murder?",
+      "expected_sections": [
+        307,
+        302,
+        303
+      ],
+      "rag": {
+        "answer": "According to Section 303 of the Indian Penal Code, the punishment for murder by a life convict is death.",
+        "citations": [
+          303,
+          307
+        ],
+        "metrics": {
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "exact_match": false,
+          "true_positive": 2,
+          "false_positive": 0,
+          "false_negative": 1
+        }
+      },
+      "baseline": {
+        "answer": "In India, the punishment for murder is governed by Section 302 of the Indian Penal Code, 1860. It states that \"Whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine.\" In other words, the punishment for murder can be either death sentence or imprisonment for life, along with a fine. However, the quantum of punishment is at the discretion of the court, and it may vary depending on the circumstances of the case. Additionally, the court may also consider the mitigating or aggravating circumstances while awarding the punishment. (Source: Indian Penal Code, 1860, Section 302)",
+        "predicted_sections": [
+          302
+        ],
+        "metrics": {
+          "precision": 1.0,
+          "recall": 0.333,
+          "f1": 0.5,
+          "exact_match": false,
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 2
+        }
+      }
+    },
+    {
+      "query": "What is punishment for cheating?",
+      "expected_sections": [
+        417,
+        418,
+        420
+      ],
+      "rag": {
+        "answer": "According to Section 417 of the Indian Penal Code, the punishment for cheating is imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
+        "citations": [
+          417,
+          418
+        ],
+        "metrics": {
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "exact_match": false,
+          "true_positive": 2,
+          "false_positive": 0,
+          "false_negative": 1
+        }
+      },
+      "baseline": {
+        "answer": "Under the Indian Penal Code (IPC), cheating is punishable under Section 415. The punishment for cheating is imprisonment for a term which may extend to one year, or with fine, or with both. In addition, under Section 420, cheating by personation is punishable with imprisonment for a term which may extend to seven years, or with fine, or with both. Additionally, under Section 463, forgery is punishable with imprisonment for a term which may extend to two years, or with fine, or with both. It is important to note that the punishment for cheating can vary depending on the specific circumstances of the case and the discretion of the court. \n\nReferences: \n\n* Indian Penal Code, Section 415\n* Indian Penal Code, Section 420\n* Indian Penal Code, Section 463\n\nNote: The above answer is based on the Indian Penal Code and is not a substitute for legal advice. It is recommended that you consult a qualified legal professional for specific legal advice.",
+        "predicted_sections": [
+          463,
+          420,
+          415
+        ],
+        "metrics": {
+          "precision": 0.333,
+          "recall": 0.333,
+          "f1": 0.333,
+          "exact_match": false,
+          "true_positive": 1,
+          "false_positive": 2,
+          "false_negative": 2
+        }
+      }
+    },
+    {
+      "query": "how much an offender can be fine can be extended for?",
+      "expected_sections": [
+        63
+      ],
+      "rag": {
+        "answer": "According to Section 63 of the Indian Penal Code, where no sum is expressed to which a fine may extend, the amount of fine to which the offender is liable is unlimited, but shall not be excessive. Therefore, the offender can be fined an unlimited amount, but the fine should not be excessive.",
+        "citations": [
+          63,
+          65
+        ],
+        "metrics": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667,
+          "exact_match": false,
+          "true_positive": 1,
+          "false_positive": 1,
+          "false_negative": 0
+        }
+      },
+      "baseline": {
+        "answer": "According to Section 34 of the Indian Penal Code, the maximum fine that can be imposed on an offender is one lakh rupees. However, the amount of fine can be extended by the Legislature by a subsequent amendment to the Code. Therefore, the maximum fine can be extended beyond one lakh rupees by a subsequent amendment to the Code. Additionally, some special Acts, such as the Prevention of Corruption Act, 1988, provide for higher fines than those prescribed in the Indian Penal Code. Therefore, the maximum fine that can be imposed on an offender can be extended beyond one lakh rupees by a special Act.",
+        "predicted_sections": [
+          34
+        ],
+        "metrics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "exact_match": false,
+          "true_positive": 0,
+          "false_positive": 1,
+          "false_negative": 1
+        }
+      }
+    },
+    {
+      "query": "what is the right of private defense?",
+      "expected_sections": [
+        99,
+        100
+      ],
+      "rag": {
+        "answer": "The right of private defence is the right to cause death or harm to an assailant in order to protect oneself from an attack. This right is governed by Sections 100 and 99 of the Indian Penal Code. According to Section 100, the right of private defence of the body extends to causing death or harm to the assailant if the offence which occasions the exercise of the right is of a certain description. Section 99, on the other hand, states that there is no right of private defence against an act which does not reasonably cause the apprehension of death or grievous hurt, and that the right of private defence does not extend to the inflicting of more harm than it is necessary to inflict for the purpose of defence.",
+        "citations": [
+          100,
+          99
+        ],
+        "metrics": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_match": true,
+          "true_positive": 2,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "baseline": {
+        "answer": "In Indian law, the right of private defense is the right of an individual to defend themselves or their property against an attack or threat, without resorting to the help of the police or other authorities. This right is enshrined in Section 96 to 106 of the Indian Penal Code (IPC). The right of private defense is divided into two categories:\n\n1. Right of private defense of the body: This is the right to defend oneself against an attack on one's own body.\n2. Right of private defense of property: This is the right to defend one's property against an attack or threat.\n\nThe right of private defense is subject to certain limitations and conditions, such as:\n\n* The defender must have a reasonable belief that the attack is imminent and that they are in danger.\n* The defender must use only the amount of force necessary to defend themselves or their property.\n* The defender must not cause unnecessary harm or injury to the attacker.\n* The defender must not use the right of private",
+        "predicted_sections": [
+          96
+        ],
+        "metrics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "exact_match": false,
+          "true_positive": 0,
+          "false_positive": 1,
+          "false_negative": 2
+        }
+      }
+    }
+  ]
+}

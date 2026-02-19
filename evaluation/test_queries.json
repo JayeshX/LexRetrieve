@@ -1,0 +1,22 @@
+[
+  {
+    "query": "What is punishment for theft?",
+    "expected_sections": [379,382]
+  },
+  {
+    "query": "What is punishment for murder?",
+    "expected_sections": [302,303,307]
+  },
+  {
+    "query": "What is punishment for cheating?",
+    "expected_sections": [420,417,418]
+  },
+  {
+    "query": "how much an offender can be fine can be extended for?",
+    "expected_sections": [63]
+  },
+  {
+    "query": "what is the right of private defense?",
+    "expected_sections": [100,99]
+  }
+]
